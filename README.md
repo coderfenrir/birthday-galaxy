@@ -1,6 +1,6 @@
 # 🌸 Birthday Galaxy
 
-![Birthday Galaxy](https://coderfenrir.github.io/proje-birthday.jpg)
+![Birthday Galaxy](proje-birthday.jpg)
 
 Her mumda bir dilek, her satırda sevgi: sürpriz dolu bir doğum günü sayfası 💖
 
